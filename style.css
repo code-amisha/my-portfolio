@@ -1,3 +1,30 @@
+/* ===== RESPONSIVE BASE STYLES ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    width: 100%;
+    max-width: 100%;
+}
 body{
     background-color: #FDF9F2;
     font-family: Arial, sans-serif;
@@ -126,7 +153,7 @@ nav h3 .highlight{
 #myimg {
     width: 364px;
     flex-shrink: 0;
-    text-align: left;
+    text-align: center;
     position: relative;
 }
 
@@ -181,6 +208,83 @@ nav h3 .highlight{
 @keyframes rotateBorder {
     to {
         transform:translateX(-50%) rotate(360deg);
+    }
+}
+
+/* ===== ABOUT SECTION RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    #about {
+        gap: 30px;
+        padding: 30px 25px 50px;
+    }
+
+    #myimg {
+        width: 300px;
+        flex-shrink: 0;
+    }
+
+    #myimg img {
+        width: 280px;
+        height: 280px;
+    }
+
+    #myimg::after {
+        width: 294px;
+        height: 294px;
+        top: 72px;
+    }
+
+    .about-text {
+        width: auto;
+        flex: 1;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    #about {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 25px 20px 45px;
+    }
+
+    #myimg {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    #myimg h2 {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    #myimg img {
+        width: 240px;
+        height: 240px;
+    }
+
+    #myimg::after {
+        width: 254px;
+        height: 254px;
+        top: 65px;
+    }
+
+    .about-text {
+        width: 100%;
+        margin-top: 0;
+        font-size: 15px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+    .about-text p {
+        margin-bottom: 16px;
     }
 }
 
@@ -285,6 +389,7 @@ nav h3 .highlight{
     font-size: 32px;
     font-weight: 700;
     letter-spacing: -1px;
+    text-align: left;
     margin: 0 0 30px;
 }
 
@@ -380,61 +485,217 @@ nav h3 .highlight{
     }
 }
 
-
+/* Education Section */
 #education {
-    padding: 80px 40px;
+    padding: 70px 8%;
+    background-color: #fdf9f2;
 }
 
+#education h2 {
+    color: #001166;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    text-align: left;
+    margin: 0 0 30px;
+}
+
+/* Education Timeline */
 .education-container {
     position: relative;
-    margin-top: 30px;
+    max-width: 850px;
+    margin: 0 auto;
     padding-left: 30px;
 }
 
+/* Timeline Line */
 .education-container::before {
     content: "";
     position: absolute;
     left: 6px;
-    top: 0;
-    bottom: 0;
+    top: 10px;
+    bottom: 35px;
     width: 2px;
     background-color: #c4b5fd;
 }
 
+/* Education Cards */
 .education-item {
     position: relative;
-    margin-bottom: 35px;
-    padding: 20px;
+    margin-bottom: 30px;
+    padding: 25px;
     background-color: #ffffff;
-    border-radius: 12px;
     border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 17, 102, 0.05);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
 }
 
+/* Card Hover */
+.education-item:hover {
+    transform: translateY(-4px);
+    border-color: #9DB8FF;
+    box-shadow: 0 8px 22px rgba(0, 17, 102, 0.09);
+}
+
+/* Timeline Dots */
 .education-item::before {
     content: "";
     position: absolute;
     left: -31px;
-    top: 40px;
+    top: 30px;
     width: 12px;
     height: 12px;
     border-radius: 50%;
     background-color: #7c3aed;
+    border: 3px solid #fdf9f2;
+    box-sizing: content-box;
 }
 
-.education-item h2 {
-    margin-top: 0;
-}
-
-.education-item h3 {
-    margin-bottom: 10px;
-}
-
+/* Education Year */
 .education-year {
-    font-weight: bold;
+    color: #687fe8;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0 0 12px;
 }
 
-.education-grade {
-    color: #6b7280;
+/* Degree Name */
+.education-item h4 {
+    color: #001166;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+/* College Name */
+.education-item p {
+    color: #555555;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Grade */
+.education-item .education-grade {
+    display: inline-block;
+    margin: 0;
+    padding: 5px 12px;
+    background-color: #e9edff;
+    color: #001166;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    #education {
+        padding: 55px 6%;
+    }
+
+    #education h2 {
+        font-size: 1.8rem;
+        margin-bottom: 35px;
+    }
+
+    .education-item {
+        padding: 22px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #education {
+        padding: 45px 20px;
+    }
+
+    #education h2 {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+    }
+
+    .education-container {
+        padding-left: 25px;
+    }
+
+    .education-container::before {
+        left: 5px;
+    }
+
+    .education-item {
+        padding: 18px;
+        margin-bottom: 22px;
+    }
+
+    .education-item::before {
+        left: -26px;
+        top: 25px;
+        width: 10px;
+        height: 10px;
+    }
+
+    .education-year {
+        font-size: 0.85rem;
+    }
+
+    .education-item h4 {
+        font-size: 1.05rem;
+    }
+
+    .education-item p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .project-card {
+        padding: 20px;
+        min-width: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .projects-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .project-card {
+        padding: 20px;
+        min-width: 0;
+    }
+
+    .project-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .project-card p {
+        font-size: 0.9rem;
+        overflow-wrap: anywhere;
+    }
+
+    .project-links {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .project-links a {
+        padding: 9px 14px;
+        font-size: 0.85rem;
+    }
 }
 
 #contact {
