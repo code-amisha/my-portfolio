@@ -5,13 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amisha Parkot</title>
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <nav id="nav-bar">
         <h3>Am<span class="highlight">i</span>sha</h3>
-        <div><a href="#home">Home</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+            <span class="bars"></span>
+        </button>
+        <div id="nav-links">
+            <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
@@ -23,58 +31,64 @@
     <section id="home">
         <h2>Hi, I'm Amisha!</h2>
         <p id="intro">Web Developer</p>
-        <p id="home-description">I craft beautiful, functional digital experience that bring ideas to life.
+        <p id="home-description">I craft beautiful, functional digital experiences that bring ideas to life.
             <br>
-            Speciallizing in modern web development and user-centered design
+            Specializing in modern web development and user-centered design
         </p>
 
         <p class="skills-line">
-            HTML | CSS | JavaScript | Java | MySQL | Git & Github
+            HTML | CSS | JavaScript | Java | MySQL | Git &amp; GitHub
         </p>
 
         <div class="home-buttons">
-            <button>View My Work</button>
-            <button>Contact Me</button>
+            <a href="#projects">View My Work</a>
+            <a href="#contact">Contact Me</a>
         </div>
     </section>
 
     <section id="about">
-        <div id="myimg">
-            <h2>About Me</h2>
-            <img src="/images/image.jpg" alt="image">
-        </div>
-        <div class="about-text">
-            <p>
-                I'm Amisha, a frontend developer who enjoys turning ideas
-                into clean, working interfaces.
-            </p>
+        <h2>About Me</h2>
+        <div class="about-content">
+            <!-- img-wrap holds the photo AND the spinning ring -->
+            <div class="img-wrap">
+                <!-- No leading "/" so the path also works on GitHub Pages -->
+                <img src="images/image2.jpg" alt="Photo of Amisha">
+            </div>
+            <div class="about-text">
+                <p>
+                    I'm Amisha, a frontend developer who enjoys turning ideas
+                    into clean, working interfaces.
+                </p>
 
-            <p>
-                I'm self-taught, currently sharpening my skills in HTML, CSS,
-                and JavaScript through hands-on projects instead of just tutorials.
-                I've designed and coded a few personal websites from scratch,
-                which taught me more about real-world problem-solving than any
-                course could.
-            </p>
+                <p>
+                    I'm self-taught, currently sharpening my skills in HTML, CSS,
+                    and JavaScript through hands-on projects instead of just tutorials.
+                    I've designed and coded a few personal websites from scratch,
+                    which taught me more about real-world problem-solving than any
+                    course could.
+                </p>
 
-            <p>
-                What I love about this whole thing is the mix of logic and creativity.
-                Like, there's a puzzle to solve, but also a "does this feel right"
-                part to it. I get a weird amount of satisfaction from making
-                something look and work exactly how I imagined it.
-            </p>
+                <p>
+                    What I love about this whole thing is the mix of logic and creativity.
+                    Like, there's a puzzle to solve, but also a "does this feel right"
+                    part to it. I get a weird amount of satisfaction from making
+                    something look and work exactly how I imagined it.
+                </p>
 
-            <p>
-                I'm looking for opportunities where I can keep learning and
-                contribute as a developer. Feel free to check out my projects
-                below or reach out, I'd love to connect.
-            </p>
+                <p>
+                    I'm looking for opportunities where I can keep learning and
+                    contribute as a developer. Feel free to check out my projects
+                    below or reach out, I'd love to connect.
+                </p>
+            </div>
         </div>
     </section>
 
     <section id="skills">
         <h2>My Skills</h2>
+        <div class="skill-band">
         <div class="skill-slider">
+            <!-- Set 1 -->
             <div class="skill-container">
                 <div class="skill-category">
                     <h3>Frontend</h3>
@@ -98,42 +112,43 @@
                 <div class="skill-category">
                     <h3>Tools</h3>
                     <div class="skill">Git</div>
-                    <div class="skill">Github</div>
-                    <div class="skill">vs code</div>
-                    <div class="skill">intellij</div>
-                </div>
-                <div class="skill-container" aria-hidden="true">
-
-                    <div class="skill-category">
-                        <h3>Frontend</h3>
-                        <div class="skill">HTML</div>
-                        <div class="skill">CSS</div>
-                        <div class="skill">JavaScript</div>
-                        <div class="skill">Bootstrap</div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Programming Language</h3>
-                        <div class="skill">Java</div>
-                        <div class="skill">Python</div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Database</h3>
-                        <div class="skill">MySQL</div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Tools</h3>
-                        <div class="skill">Git</div>
-                        <div class="skill">GitHub</div>
-                        <div class="skill">VS Code</div>
-                        <div class="skill">IntelliJ</div>
-                    </div>
-
+                    <div class="skill">GitHub</div>
+                    <div class="skill">VS Code</div>
+                    <div class="skill">IntelliJ</div>
                 </div>
             </div>
 
+            <!-- Set 2: exact copy so the scroll loops smoothly (hidden from screen readers) -->
+            <div class="skill-container" aria-hidden="true">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill">HTML</div>
+                    <div class="skill">CSS</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">Bootstrap</div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Programming Language</h3>
+                    <div class="skill">Java</div>
+                    <div class="skill">Python</div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill">MySQL</div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skill">Git</div>
+                    <div class="skill">GitHub</div>
+                    <div class="skill">VS Code</div>
+                    <div class="skill">IntelliJ</div>
+                </div>
+            </div>
+        </div>
+        </div>
     </section>
 
     <section id="projects">
@@ -148,12 +163,10 @@
                 <div class="project-links">
                     <a href="https://code-amisha.github.io/Calculator/"
                        target="_blank"
-                       rel="noopener noreferrer">Live Demo
-                    </a>
+                       rel="noopener noreferrer">Live Demo</a>
                     <a href="https://github.com/code-amisha/Calculator.git"
                        target="_blank"
                        rel="noopener noreferrer">GitHub</a>
-        
                 </div>
             </div>
 
@@ -165,8 +178,7 @@
                 <div class="project-links">
                     <a href="https://github.com/code-amisha/SnakeGame.git"
                        target="_blank"
-                       rel="noopener noreferrer">View Code
-                    </a>
+                       rel="noopener noreferrer">View Code</a>
                 </div>
             </div>
         </div>
@@ -178,7 +190,7 @@
             <div class="education-item">
                 <h3 class="education-year">2024-2026</h3>
                 <h4>Master of Computer Application</h4>
-                <p>Tulsiramji Gaikwad-Patil College of Engineering & Technology,Nagpur</p>
+                <p>Tulsiramji Gaikwad-Patil College of Engineering &amp; Technology, Nagpur</p>
                 <p class="education-grade">9.2</p>
             </div>
 
@@ -192,30 +204,35 @@
     </section>
 
     <section id="contact">
-        <h1>Contact Me</h1>
+        <h2>Contact Me</h2>
         <p>Have a question or want to work together? Feel free to contact me!</p>
 
         <div class="contact-container">
             <div class="contact-info">
-                <h2>Let's Connect</h2>
+                <h3>Let's Connect</h3>
                 <p>Email: amishaparkot@example.com</p>
-                <p>GitHub: github.com/code-amisha</p>
-                <p>LinkedIn:https://www.linkedin.com/in/amisha-parkot</p>
+                <p>GitHub: <a href="https://github.com/code-amisha" target="_blank" rel="noopener noreferrer">github.com/code-amisha</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/amisha-parkot" target="_blank" rel="noopener noreferrer">linkedin.com/in/amisha-parkot</a></p>
             </div>
 
             <div class="contact-form">
-                <h2>Send Me a Message</h2>
+                <h3>Send Me a Message</h3>
 
-                <form>
-                    <input type="text" placeholder="Your Name">
-                    <input type="email" placeholder="Your Email">
-                    <input type="text" placeholder="Subject">
-                    <textarea placeholder="Your Message"></textarea>
+                <form id="contact-form" novalidate>
+                    <input type="text" name="name" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
+                    <input type="email" name="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
+                    <input type="text" name="subject" placeholder="Subject" aria-label="Subject">
+                    <textarea name="message" placeholder="Your Message" aria-label="Your message" required></textarea>
                     <button type="submit">Send Message</button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                 </form>
             </div>
         </div>
     </section>
+    <footer>
+    <p>Designed &amp; coded by Amisha Parkot &copy; <span id="year">2026</span></p>
+    </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
