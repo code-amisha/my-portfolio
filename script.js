@@ -64,7 +64,7 @@ if (menuLinks.length > 0) {
 
 // STEP FOR YOU: make a free form at https://formspree.io, copy your form link,
 // and paste it between the quotes. It looks like: https://formspree.io/f/abcdwxyz
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://formspree.io/f/moedbgya';
 
 const form = document.getElementById('contact-form');
 const statusText = document.getElementById('form-status');
