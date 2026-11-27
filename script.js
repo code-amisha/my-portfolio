@@ -1,10 +1,3 @@
-/* ==========================================================
-   Amisha Parkot – portfolio JavaScript
-   Four small features, each in its own numbered block.
-   Every block first checks that its HTML exists ("if (...)"),
-   so one missing piece can never break the others.
-   ========================================================== */
-
 
 /* ---------- 1. Mobile menu (the ☰ button on phones) ---------- */
 
@@ -39,7 +32,6 @@ const sections = document.querySelectorAll('section[id]');
 const menuLinks = document.querySelectorAll('#nav-links a');
 
 if (menuLinks.length > 0) {
-    // IntersectionObserver tells us when a section crosses a thin line in the middle of the screen
     const observer = new IntersectionObserver(
         (entries) => {
             entries.forEach((entry) => {
@@ -61,9 +53,6 @@ if (menuLinks.length > 0) {
 
 
 /* ---------- 3. Contact form: check the fields and send the message ---------- */
-
-// STEP FOR YOU: make a free form at https://formspree.io, copy your form link,
-// and paste it between the quotes. It looks like: https://formspree.io/f/abcdwxyz
 const FORM_ENDPOINT = 'https://formspree.io/f/moedbgya';
 
 const form = document.getElementById('contact-form');
