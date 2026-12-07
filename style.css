@@ -580,7 +580,7 @@ nav a.active:hover {
 
 .project-card > * {
     position: relative;
-    z-index: 1;                      /* keeps the text above the circle */
+    z-index: 1;                      
 }
 
 .project-card h3 {
@@ -610,7 +610,7 @@ nav a.active:hover {
 .project-links a {
     display: inline-flex;
     align-items: center;
-    min-height: 44px;                /* big enough for a thumb */
+    min-height: 44px;                
     padding: 10px 22px;
     border: 2px solid var(--ink);
     border-radius: 999px;
@@ -745,7 +745,7 @@ nav a.active:hover {
 
 .contact-container {
     display: flex;
-    flex-wrap: wrap;                 /* on narrow screens the form drops below the info */
+    flex-wrap: wrap;                 
     gap: 40px;
     margin-top: 36px;
 }
@@ -765,7 +765,7 @@ nav a.active:hover {
 
 .contact-info p {
     margin: 0 0 8px;
-    overflow-wrap: anywhere;         /* long links wrap instead of widening the page */
+    overflow-wrap: anywhere;         
 }
 
 .contact-info a {
@@ -787,7 +787,7 @@ nav a.active:hover {
     border-radius: 18px;
     color: var(--ink);
     font-family: inherit;
-    font-size: 16px;                 /* 16px stops iPhones from zooming in on tap */
+    font-size: 16px;                 
 }
 
 .contact-form textarea {

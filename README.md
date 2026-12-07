@@ -53,7 +53,7 @@ I built this portfolio from scratch with HTML, CSS and JavaScript to show my wor
 ## 📫 Contact Me
 
 - **Email:** [amishaparkot@gmail.com](mailto:amishaparkot@gmail.com)
-- **LinkedIn:** [linkedin.com/in/amisha-parkot](https://www.linkedin.com/in/amisha-parkot)
+- **LinkedIn:** [linkedin.com/in/amisha-parkot](https://www.linkedin.com/in/amisha-parkot-81b4a228b/)
 - **GitHub:** [github.com/code-amisha](https://github.com/code-amisha)
 
 ⭐ If you like this project, feel free to give it a star!

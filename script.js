@@ -6,8 +6,8 @@ const navLinks = document.getElementById('nav-links');
 
 if (navToggle && navLinks) {
     const setMenu = (isOpen) => {
-        navLinks.classList.toggle('open', isOpen);                    // show/hide the links
-        navToggle.setAttribute('aria-expanded', String(isOpen));      // tells screen readers the state
+        navLinks.classList.toggle('open', isOpen);                    
+        navToggle.setAttribute('aria-expanded', String(isOpen));      
         navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
     };
 
@@ -26,7 +26,7 @@ if (navToggle && navLinks) {
 }
 
 
-/* ---------- 2. Highlight the nav link of the section you are reading ---------- */
+/* ---------- 2. Highlight the nav link of the section ---------- */
 
 const sections = document.querySelectorAll('section[id]');
 const menuLinks = document.querySelectorAll('#nav-links a');
@@ -45,14 +45,14 @@ if (menuLinks.length > 0) {
                 });
             });
         },
-        { rootMargin: '-45% 0px -50% 0px' }   // only watch the middle strip of the screen
+        { rootMargin: '-45% 0px -50% 0px' }   
     );
 
     sections.forEach((section) => observer.observe(section));
 }
 
 
-/* ---------- 3. Contact form: check the fields and send the message ---------- */
+/* ---------- 3. Contact form ---------- */
 const FORM_ENDPOINT = 'https://formspree.io/f/moedbgya';
 
 const form = document.getElementById('contact-form');
@@ -64,11 +64,11 @@ if (form) {
     const showStatus = (type, message) => {
         if (!statusText) return;
         statusText.textContent = message;
-        statusText.className = 'form-status ' + type;   // "success" or "error" (colors are in the CSS)
+        statusText.className = 'form-status ' + type;   
     };
 
     form.addEventListener('submit', async (event) => {
-        event.preventDefault();                          // stop the page from reloading
+        event.preventDefault();                          
 
         // Let the browser check "required" and the email format
         if (!form.checkValidity()) {
